@@ -4,19 +4,54 @@
   "description": "A time-sensitive event website with speakers, schedule, venue info, and registration.",
   "category": "website",
   "framework": null,
-  "tags": ["event", "conference", "summit", "workshop", "seminar", "meetup", "hackathon", "festival", "webinar", "expo"],
+  "tags": [
+    "event",
+    "conference",
+    "summit",
+    "workshop",
+    "seminar",
+    "meetup",
+    "hackathon",
+    "festival",
+    "webinar",
+    "expo"
+  ],
   "is_featured": false,
   "difficulty": "beginner",
   "estimated_time": "15 minutes with Host Direct",
   "commander_tools": [],
   "app_type": "cx",
   "sections": [
-    { "id": "hero", "name": "Hero + Countdown", "purpose": "Event name, date, location, countdown timer, and register CTA" },
-    { "id": "speakers", "name": "Speakers / Performers", "purpose": "Speaker cards with headshots, titles, and bios" },
-    { "id": "schedule", "name": "Schedule / Agenda", "purpose": "Timeline of sessions with times, titles, and speakers" },
-    { "id": "venue", "name": "Venue & Logistics", "purpose": "Venue photo, map, parking, transport, accommodation info" },
-    { "id": "sponsors", "name": "Sponsors / Partners", "purpose": "Tiered logo bar for event sponsors" },
-    { "id": "registration", "name": "Registration / Tickets", "purpose": "Pricing cards and registration form or ticketing platform link" }
+    {
+      "id": "hero",
+      "name": "Hero + Countdown",
+      "purpose": "Event name, date, location, countdown timer, and register CTA"
+    },
+    {
+      "id": "speakers",
+      "name": "Speakers / Performers",
+      "purpose": "Speaker cards with headshots, titles, and bios"
+    },
+    {
+      "id": "schedule",
+      "name": "Schedule / Agenda",
+      "purpose": "Timeline of sessions with times, titles, and speakers"
+    },
+    {
+      "id": "venue",
+      "name": "Venue & Logistics",
+      "purpose": "Venue photo, map, parking, transport, accommodation info"
+    },
+    {
+      "id": "sponsors",
+      "name": "Sponsors / Partners",
+      "purpose": "Tiered logo bar for event sponsors"
+    },
+    {
+      "id": "registration",
+      "name": "Registration / Tickets",
+      "purpose": "Pricing cards and registration form or ticketing platform link"
+    }
   ],
   "design": {
     "colorPalette": "Energetic — dark backgrounds with vibrant accents (electric blue, coral, lime)",
@@ -27,5 +62,12 @@
   "starter_prompt": "I want to build an event website using the WaymakerOS Event blueprint. Use host_blueprint_get with blueprint_id \"website-event\" to get the full blueprint, then guide me through building it with Host Direct.",
   "seo_title": "Event Website Template — Build with AI | WaymakerOS",
   "seo_description": "Build a professional event website in minutes with AI. Speakers, schedule, countdown timer, and registration — perfect for conferences and summits.",
-  "seo_keywords": ["event website template", "conference website builder AI", "event landing page template"]
+  "seo_keywords": [
+    "event website template",
+    "conference website builder AI",
+    "event landing page template"
+  ],
+  "topics": [
+    "websites"
+  ]
 }
